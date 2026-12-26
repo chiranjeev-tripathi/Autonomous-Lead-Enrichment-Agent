@@ -1,0 +1,100 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "data": {
+      "company_overview": "Postman is an API platform that simplifies every step of the API lifecycle, enabling developers to build, test, and monitor APIs faster and more collaboratively. It provides governance, automation, and AI‑native tools to streamline API creation and usage for teams worldwide.",
+      "target_audience": "Developers, API teams, and organizations seeking a comprehensive platform for API design, testing, monitoring, and governance.",
+      "contact_emails": [
+        "accommodations@postman.com",
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO and co‑founder",
+          "linkedin_url": null
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co‑founder",
+          "linkedin_url": null
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co‑founder",
+          "linkedin_url": null
+        }
+      ]
+    },
+    "data_confidence_score": 0.85,
+    "pages_crawled": [
+      "https://postman.com",
+      "https://www.postman.com/company/about-postman",
+      "https://www.postman.com/company/careers",
+      "https://www.postman.com/company/contact-us",
+      "https://www.postman.com/company/press-media",
+      "https://www.postman.com/company/contact-sales"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 3395,
+      "output_tokens": 204,
+      "estimated_cost_usd": null
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "data": {
+      "company_overview": "Supabase is a fully managed Postgres platform that offers authentication, real-time data, storage, and edge functions, enabling developers to build applications without managing infrastructure. It serves developers and enterprise teams looking for an open-source alternative to Firebase with robust security and scalability.",
+      "target_audience": "Developers and enterprise teams building web, mobile, and AI-powered applications",
+      "contact_emails": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "leadership": []
+    },
+    "data_confidence_score": 0.6,
+    "pages_crawled": [
+      "https://supabase.com",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/pricing"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 3442,
+      "output_tokens": 159,
+      "estimated_cost_usd": null
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "data": {
+      "company_overview": "Vapi.ai offers a unified platform for building, deploying, and improving voice agents at scale, enabling businesses to go from prompt to production quickly. The platform provides orchestration, real‑time monitoring, and enterprise‑grade configurability with support for Fortune 100 requirements such as SOC 2, HIPAA, and PCI compliance.",
+      "target_audience": "Enterprises and developers building voice agents for customer support, lead qualification, appointment scheduling, and other conversational use cases that require scalable, secure, and compliant solutions.",
+      "contact_emails": [],
+      "leadership": []
+    },
+    "data_confidence_score": 0.45,
+    "pages_crawled": [
+      "https://vapi.ai",
+      "https://vapi.ai/pricing"
+    ],
+    "errors": [],
+    "usage": {
+      "input_tokens": 2099,
+      "output_tokens": 149,
+      "estimated_cost_usd": null
+    }
+  }
+]
